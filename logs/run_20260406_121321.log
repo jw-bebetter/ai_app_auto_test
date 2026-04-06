@@ -1,0 +1,107 @@
+[2026-04-06 12:13:21] [INFO] [conftest:50] 日志文件: D:\qoder_workspace\app_automation\logs\run_20260406_121321.log
+[2026-04-06 12:13:21] [INFO] [utils.driver_factory:125] 重启 adb server（kill-server + start-server）...
+[2026-04-06 12:13:26] [INFO] [utils.driver_factory:134] 尝试连接夜神模拟器: 127.0.0.1:62025
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:46] 在线设备: ['127.0.0.1:62025']
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:143] 检测到在线设备: 127.0.0.1:62025
+[2026-04-06 12:13:28] [INFO] [conftest:62] 设备已就绪: 127.0.0.1:62025
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:179] Appium Server 已在端口 4723 运行
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:250] noReset=false，设置 app 路径: D:\qoder_workspace\app_automation\AIxingchen_3.1.1.apk
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:265] 正在连接 Appium Server: http://127.0.0.1:4723
+[2026-04-06 12:13:28] [INFO] [utils.driver_factory:266] 设备: 127.0.0.1:62025, 包名: com.kdcloudapp
+[2026-04-06 12:13:34] [INFO] [utils.driver_factory:284] Appium Driver 创建成功
+[2026-04-06 12:13:34] [INFO] [conftest:85] Driver 已就绪
+[2026-04-06 12:13:37] [INFO] [pages.dev_settings_page:178] ===== 检测测试模式 =====
+[2026-04-06 12:13:37] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("密码登录") (超时: 2s)
+[2026-04-06 12:13:47] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("同意") (超时: 2s)
+[2026-04-06 12:13:47] [INFO] [pages.dev_settings_page:159] 发现隐私协议弹框，点击【同意】（第 1 次）
+[2026-04-06 12:13:47] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("同意")
+[2026-04-06 12:13:47] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("同意") (超时: 15s)
+[2026-04-06 12:13:50] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("密码登录") (超时: 2s)
+[2026-04-06 12:13:52] [INFO] [pages.dev_settings_page:154] 登录页面已加载
+[2026-04-06 12:13:52] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("测试环境") (超时: 5s)
+[2026-04-06 12:14:02] [INFO] [pages.dev_settings_page:191] 未检测到测试模式，开始设置...
+[2026-04-06 12:14:02] [INFO] [pages.dev_settings_page:59] 屏幕尺寸: 900x1600, 长按位置: (801, 96)
+[2026-04-06 12:14:02] [INFO] [pages.base_page:152] 长按坐标: (801, 96), 持续 5000ms
+[2026-04-06 12:14:11] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().textContains("开发者口令") (超时: 5s)
+[2026-04-06 12:14:11] [INFO] [pages.dev_settings_page:73] 开发者口令弹框已出现
+[2026-04-06 12:14:11] [INFO] [pages.dev_settings_page:51] 计算开发者口令: 1214
+[2026-04-06 12:14:11] [INFO] [pages.dev_settings_page:87] 已通过 ADB 输入口令: 1214
+[2026-04-06 12:14:12] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("确定")
+[2026-04-06 12:14:12] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("确定") (超时: 15s)
+[2026-04-06 12:14:12] [INFO] [pages.dev_settings_page:92] 已点击确定
+[2026-04-06 12:14:15] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("保存设置") (超时: 10s)
+[2026-04-06 12:14:15] [INFO] [pages.dev_settings_page:102] 开发者配置页面已加载
+[2026-04-06 12:14:15] [INFO] [pages.dev_settings_page:105] 点击切换到【测试环境】
+[2026-04-06 12:14:15] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("测试环境")
+[2026-04-06 12:14:15] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("测试环境") (超时: 15s)
+[2026-04-06 12:14:17] [INFO] [pages.base_page:90] 等待元素 [present]: -android uiautomator=new UiSelector().textContains("安全键盘") (超时: 5s)
+[2026-04-06 12:14:17] [INFO] [pages.dev_settings_page:117] 安全键盘文本位置: (24, 659), 点击开关坐标: (828, 678)
+[2026-04-06 12:14:18] [INFO] [pages.dev_settings_page:121] 已点击安全键盘开关
+[2026-04-06 12:14:18] [INFO] [pages.dev_settings_page:126] 点击【保存设置】
+[2026-04-06 12:14:18] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("保存设置")
+[2026-04-06 12:14:18] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("保存设置") (超时: 15s)
+[2026-04-06 12:14:21] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("同意") (超时: 5s)
+[2026-04-06 12:14:21] [INFO] [pages.dev_settings_page:133] 保存后发现隐私协议弹框，点击【同意】
+[2026-04-06 12:14:21] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("同意")
+[2026-04-06 12:14:21] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("同意") (超时: 15s)
+[2026-04-06 12:14:25] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("测试环境") (超时: 10s)
+[2026-04-06 12:14:25] [INFO] [pages.dev_settings_page:208] 测试模式设置成功！
+[2026-04-06 12:14:25] [INFO] [conftest:91] 测试模式已就绪，开始执行测试
+[2026-04-06 12:14:28] [INFO] [pages.login_page:45] 检查隐私协议弹框...
+[2026-04-06 12:14:28] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("同意") (超时: 5s)
+[2026-04-06 12:14:38] [INFO] [pages.login_page:51] 未发现隐私协议弹框，跳过
+[2026-04-06 12:14:38] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("密码登录") (超时: 5s)
+[2026-04-06 12:14:38] [INFO] [pages.login_page:55] 切换到【密码登录】Tab
+[2026-04-06 12:14:38] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("密码登录")
+[2026-04-06 12:14:38] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("密码登录") (超时: 15s)
+[2026-04-06 12:14:40] [INFO] [pages.login_page:61] 输入手机号: 13686805851
+[2026-04-06 12:14:40] [INFO] [pages.base_page:135] 输入文本: xpath=//android.widget.EditText[contains(@text, "请输入手机号") or contains(@hint, "请输入手机号")] <- '13686805851'
+[2026-04-06 12:14:40] [INFO] [pages.base_page:90] 等待元素 [visible]: xpath=//android.widget.EditText[contains(@text, "请输入手机号") or contains(@hint, "请输入手机号")] (超时: 15s)
+[2026-04-06 12:14:42] [INFO] [pages.login_page:66] 输入密码: ******
+[2026-04-06 12:14:42] [INFO] [pages.base_page:135] 输入文本: xpath=//android.widget.EditText[contains(@text, "请输入密码") or contains(@hint, "请输入密码")] <- 'A1234567.'
+[2026-04-06 12:14:42] [INFO] [pages.base_page:90] 等待元素 [visible]: xpath=//android.widget.EditText[contains(@text, "请输入密码") or contains(@hint, "请输入密码")] (超时: 15s)
+[2026-04-06 12:14:43] [INFO] [pages.login_page:71] 点击【登录】按钮
+[2026-04-06 12:14:43] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("登录")
+[2026-04-06 12:14:43] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("登录") (超时: 15s)
+[2026-04-06 12:14:44] [INFO] [pages.login_page:144] 登录请求已发送，等待响应...
+[2026-04-06 12:14:44] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("同意") (超时: 1s)
+[2026-04-06 12:14:45] [INFO] [pages.login_page:93] 登录后发现'同意'按钮，点击...
+[2026-04-06 12:14:45] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().text("同意")
+[2026-04-06 12:14:45] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().text("同意") (超时: 15s)
+[2026-04-06 12:14:49] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("首页") (超时: 2s)
+[2026-04-06 12:15:42] [INFO] [pages.login_page:101] 检测到首页底部 Tab，登录成功
+[2026-04-06 12:15:42] [INFO] [tests.test_login_to_account:36] 登录流程完成
+[2026-04-06 12:15:45] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().textContains("社区等服务功能搬至帮助中心") (超时: 5s)
+[2026-04-06 12:16:36] [INFO] [pages.home_page:86] 发现首页蒙层，点击提示文字关闭
+[2026-04-06 12:16:36] [INFO] [pages.base_page:90] 等待元素 [present]: -android uiautomator=new UiSelector().textContains("社区等服务功能搬至帮助中心") (超时: 5s)
+[2026-04-06 12:17:29] [INFO] [pages.home_page:134] 确保目标账套: APP接口自动化测试_feat
+[2026-04-06 12:17:29] [INFO] [pages.base_page:90] 等待元素 [visible]: xpath=(//android.widget.TextView[string-length(@text) > 2])[1] (超时: 10s)
+[2026-04-06 12:18:20] [INFO] [pages.home_page:53] 当前账套名称: APPfeat_international
+[2026-04-06 12:18:20] [INFO] [pages.home_page:66] 账套匹配: 当前='APPfeat_international', 目标='APP接口自动化测试_feat', 匹配=False
+[2026-04-06 12:18:20] [INFO] [pages.home_page:140] 当前账套不是目标账套，开始切换到: APP接口自动化测试_feat
+[2026-04-06 12:18:20] [INFO] [pages.home_page:71] 点击账套名称区域
+[2026-04-06 12:18:20] [INFO] [pages.base_page:90] 等待元素 [present]: xpath=(//android.widget.TextView[string-length(@text) > 2])[1] (超时: 5s)
+[2026-04-06 12:19:02] [INFO] [pages.home_page:112] 选择账套: APP接口自动化测试_feat
+[2026-04-06 12:19:02] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("我知道了") (超时: 3s)
+[2026-04-06 12:19:22] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("社区") (超时: 3s)
+[2026-04-06 12:19:43] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().textContains("APP接口自动化测试_feat") (超时: 5s)
+[2026-04-06 12:20:04] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("APP接口自动化测试_feat") (超时: 2s)
+[2026-04-06 12:20:24] [INFO] [pages.base_page:203] 向上滑动: (450, 1280) -> (450, 320)
+[2026-04-06 12:20:26] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("APP接口自动化测试_feat") (超时: 2s)
+[2026-04-06 12:20:46] [INFO] [pages.base_page:203] 向上滑动: (450, 1280) -> (450, 320)
+[2026-04-06 12:20:47] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("APP接口自动化测试_feat") (超时: 2s)
+[2026-04-06 12:21:08] [INFO] [pages.base_page:203] 向上滑动: (450, 1280) -> (450, 320)
+[2026-04-06 12:21:09] [INFO] [pages.base_page:90] 等待元素 [visible]: -android uiautomator=new UiSelector().text("APP接口自动化测试_feat") (超时: 2s)
+[2026-04-06 12:22:00] [INFO] [pages.base_page:243] 第 4 次滑动后找到文本: APP接口自动化测试_feat
+[2026-04-06 12:22:00] [INFO] [pages.base_page:118] 点击元素: -android uiautomator=new UiSelector().textContains("APP接口自动化测试_feat")
+[2026-04-06 12:22:00] [INFO] [pages.base_page:90] 等待元素 [clickable]: -android uiautomator=new UiSelector().textContains("APP接口自动化测试_feat") (超时: 15s)
+[2026-04-06 12:23:43] [INFO] [pages.base_page:90] 等待元素 [visible]: xpath=(//android.widget.TextView[string-length(@text) > 2])[1] (超时: 10s)
+[2026-04-06 12:24:34] [INFO] [pages.home_page:53] 当前账套名称: APP接口自动化测试_feat
+[2026-04-06 12:24:34] [INFO] [pages.home_page:66] 账套匹配: 当前='APP接口自动化测试_feat', 目标='APP接口自动化测试_feat', 匹配=True
+[2026-04-06 12:24:34] [INFO] [pages.home_page:147] 账套切换成功
+[2026-04-06 12:24:34] [INFO] [pages.base_page:90] 等待元素 [visible]: xpath=(//android.widget.TextView[string-length(@text) > 2])[1] (超时: 10s)
+[2026-04-06 12:25:24] [INFO] [pages.home_page:53] 当前账套名称: APP接口自动化测试_feat
+[2026-04-06 12:25:24] [INFO] [tests.test_login_to_account:52] 最终账套: APP接口自动化测试_feat
+[2026-04-06 12:25:24] [INFO] [tests.test_login_to_account:60] ===== 用例执行完成，总耗时: 659.41s =====
+[2026-04-06 12:25:24] [INFO] [conftest:96] 所有测试完成，关闭 Driver
+[2026-04-06 12:25:25] [INFO] [utils.driver_factory:292] Appium Driver 已关闭

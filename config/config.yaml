@@ -1,0 +1,53 @@
+# Appium 配置
+appium:
+  server: "http://127.0.0.1:4723"
+
+# 夜神模拟器配置
+nox:
+  # 夜神模拟器安装目录
+  install_dir: "D:\\yeshen\\Nox\\bin"
+  # 模拟器实例名称（NoxConsole.exe list 显示的名称）
+  instance_name: "Nox_1"
+  # 模拟器索引（NoxConsole.exe launch -index:x）
+  instance_index: 1
+  # ADB 连接地址（Nox_1 端口是 62025，nox 端口是 62001）
+  adb_host: "127.0.0.1:62025"
+  # 等待模拟器启动的最大秒数
+  boot_timeout: 180
+
+# 设备 Capabilities
+caps:
+  platformName: "Android"
+  automationName: "UiAutomator2"
+  deviceName: "127.0.0.1:62025"
+  appPackage: "com.kdcloudapp"
+  appActivity: "com.kdcloudapp.StartActivity"
+  noReset: false
+  autoGrantPermissions: true
+  newCommandTimeout: 300
+  appWaitDuration: 30000
+  unicodeKeyboard: true
+  resetKeyboard: true
+  skipServerInstallation: false
+
+# 全局超时（秒）
+timeout:
+  implicit_wait: 10
+  explicit_wait: 15
+  page_load: 30
+
+# 截图目录
+screenshot_dir: "screenshots"
+
+# APK 安装配置（新启动模拟器时自动安装）
+apk:
+  path: "AIxingchen_3.1.1.apk"
+
+# 登录账号信息
+login:
+  phone: "13686805851"
+  password: "A1234567."
+
+# 目标账套
+account:
+  target_name: "APP接口自动化测试_feat"
