@@ -1,0 +1,1183 @@
+<changelist name="在进行更新之前于_2026_4_7_23_58_取消提交了更改_[更改]" date="1775577664991" recycled="false" toDelete="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/在进行更新之前于_2026_4_7_23_58_取消提交了更改_[更改]/shelved.patch" />
+  <option name="DESCRIPTION" value="在进行更新之前于 2026/4/7 23:58 取消提交了更改 [更改]" />
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_114459.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260402_111703.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_agree_privacy_20260401_112808.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260401_123304.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_114700.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_113047.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_113116.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_体验新版_)_20260402_112528.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260401_140337.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/debug_settings_screenshot.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260402_112417.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_120518.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260401_141730.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_114931.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_112457.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_095453.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_101427.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_开发者口令_)_20260401_194120.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_click_account_name_20260402_200101.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_103017.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_110243.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_社区等服务功能搬至帮助中心_)_20260406_103322.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_100800.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_120109.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_103010.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_121241.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_094829.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_101603.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_110855.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_095635.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260402_195942.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_113541.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260402_110959.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_123302.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_click_account_name_20260406_115150.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260401_121320.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_143842.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_143724.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_095612.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_112926.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_105655.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_社区等服务功能搬至帮助中心_)_20260406_101727.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_112448.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_094606.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260402_105209.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_095438.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_200020.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_APP接口自动化测试_feat_20260402_200135.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_141651.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260402_200158.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260402_105759.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_120054.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_113457.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260402_200055.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_110315.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260406_115254.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_110804.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260402_111712.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_privacy_20260401_112207.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260401_141732.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_164835.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260401_110226.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_123238.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_195858.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_094726.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_140311.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260402_111010.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260402_100814.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260402_150157.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_105215.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260402_112416.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_140534.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260401_143725.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_111954.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260402_111705.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_113102.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_120112.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_114108.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_135633.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260402_103011.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_120105.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_select_account_20260406_103805.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260401_123447.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_121254.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_143941.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_140117.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_xpath___android.widget.Switch_20260401_140337.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260401_123106.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260402_200123.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_110339.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/current_page.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_page_not_found_20260402_150213.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_094609.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260402_112350.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_113036.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_114633.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_111857.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_114952.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_APP接口自动化测试_feat_20260401_123346.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260401_143944.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_095527.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_select_account_20260406_115551.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_194108.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_103343.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_select_account_20260401_123434.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260402_105814.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260402_111652.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_141716.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_112928.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_100820.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_click_account_name_20260401_123310.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_体验新版_)_20260402_111052.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_141540.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_101810.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_194045.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_开发者口令_)_20260401_140127.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_143828.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_094847.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_dialog_not_found_20260401_140128.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_114126.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260406_101550.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_123054.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_114438.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260402_111721.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_141549.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_113045.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_101641.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/login_page_not_found_20260406_101430.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_agree_privacy_20260401_112205.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_120116.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_195956.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_112432.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_123321.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260402_150147.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260402_111722.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/already_new_version_20260402_111104.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_094617.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_click_account_name_20260401_140450.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_140511.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_095431.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_120121.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260401_143943.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_094813.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_110318.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_111922.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_095439.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_140108.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_113058.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_114129.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260402_111017.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260401_140345.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260402_112400.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260402_105812.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_105710.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260401_123305.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_095424.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260401_143942.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260402_200112.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_112929.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_112905.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260402_200233.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260402_200146.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260401_160937.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_101813.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260402_195916.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_111936.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260401_140322.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_110326.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_113542.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_110311.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_171208.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_094814.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_114730.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_114119.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_112406.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_111728.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_101403.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_140359.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260402_105656.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_123226.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_privacy_20260401_112809.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_113051.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_113518.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_111913.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_101812.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_110801.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_111929.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_204018.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_140501.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_xpath___android.widget.TextView[@text__体验新版_]_.._.._preceding-sibli_20260401_121332.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_094631.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_110321.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260406_103509.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_094750.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_体验新版_)_20260402_111739.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/login_page.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_102932.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260401_141551.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/FAIL_tests_test_homepage.py_TestHomepageNewVersion_test_new_version_entry_visible.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_111940.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260401_171215.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_094601.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_094705.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_114133.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260402_111008.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_140320.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_101748.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_123412.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_141620.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_115015.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_114708.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260402_195925.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_160929.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260406_115316.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260401_204032.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_112335.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_page_not_found_20260401_135649.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_100812.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260402_105810.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_120104.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_123105.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_105746.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_105621.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_体验新版_)_20260402_112539.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_保存设置_)_20260401_135649.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_112422.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_110803.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260401_160931.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260401_140326.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260402_112406.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_143917.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_101353.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_114134.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_APP接口自动化测试_feat_20260406_103426.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_xpath___android.widget.TextView[@text__体验新版_]_.._.._preceding-sibli_20260401_121345.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_120424.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_112503.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_094613.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_112423.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_114117.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_094905.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260401_164854.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260402_195934.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260406_103446.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_112507.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_114705.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260401_141605.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260402_195927.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260401_140341.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_开发者口令_)_20260401_204042.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_105208.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_095428.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_select_account_20260402_200229.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260401_123107.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_140558.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_click_account_name_20260406_103302.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260402_111025.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260406_094811.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_123031.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_123251.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260401_135635.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_113102.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_094617.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_123358.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_143738.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260401_143829.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260406_102918.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_141703.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_102958.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260401_141558.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_agree.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_140546.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_200031.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_112440.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/switched_to_password_login_20260401_123004.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_111924.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_110325.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_112433.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_095633.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260401_141555.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_095435.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_114148.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_095548.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_103900.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_094549.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260402_105812.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260402_111020.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_143929.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_123333.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260402_195931.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_120038.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260402_094840.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_123424.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_dialog_not_found_20260401_194122.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260402_150159.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_101703.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260402_195942.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_120427.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_113020.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260401_171210.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260402_200057.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/already_new_version_20260402_112540.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_103126.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_110719.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_122524.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260401_141729.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_123042.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_114711.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_110740.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_121317.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260402_200211.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_社区等服务功能搬至帮助中心_)_20260406_115211.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260402_200057.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260401_121319.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260406_103103.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_110300.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260402_111014.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_194056.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260401_121333.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_体验新版_)_20260402_111104.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_140623.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260401_140345.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260401_164848.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_114715.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_094559.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260406_120120.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/already_new_version_20260402_111740.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_115013.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_103127.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_095634.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_194033.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260402_200044.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_114716.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_114649.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260402_105735.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260402_111709.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_111940.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_103404.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260406_095413.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_143906.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_171156.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260406_103531.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_112437.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_跳过_)_20260401_141727.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_160918.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_测试环境_)_20260401_135624.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_115645.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_203955.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/FAIL_tests_test_login.py_TestLogin_test_03_check_and_switch_account.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260402_112409.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/app_launched_20260402_111031.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_guide_20260406_120426.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_111932.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_APP接口自动化测试_feat_)_20260401_140610.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_post_agree_20260402_111024.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_114658.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_094533.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_110309.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260406_112444.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_112241.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_105116.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260402_195938.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_095357.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_204007.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_already_active_20260402_094841.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_社区等服务功能搬至帮助中心_)_20260406_103042.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260402_111716.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260406_120134.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260401_141601.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_101416.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_APP接口自动化测试_feat_20260406_115233.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().textContains(_APP接口自动化测试_feat_20260401_140523.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_143712.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_dialog_not_found_20260401_204043.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/after_dismiss_overlay_20260406_112843.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260401_141606.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_loaded_20260406_114123.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260402_112402.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_long_press_20260406_095422.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_我知道了_)_20260401_121306.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_同意_)_20260401_184415.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_configured_20260406_113054.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_settings_saved_20260402_112412.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/check_account_20260406_115016.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/test_mode_verified_20260406_112449.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_保存设置_)_20260402_150212.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_103124.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_社区_)_20260406_113540.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/account_not_found_20260401_140625.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/final_account_check_20260406_113634.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260406_114051.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/wait_timeout_-android_uiautomator_new_UiSelector().text(_密码登录_)_20260401_164847.png" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="ai_app_auto_test/screenshots/dev_password_input_20260406_112434.png" />
+  </binary>
+</changelist>
