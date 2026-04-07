@@ -19,6 +19,9 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.pyc
+# HTML files
+*.html
 
 # Virtual Environment
 venv/
