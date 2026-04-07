@@ -1,5 +1,4 @@
 import logging
-from math import fabs
 import os
 import socket
 import subprocess
@@ -14,9 +13,10 @@ logger = logging.getLogger(__name__)
 
 
 class DriverFactory:
-    """Appium Driver 工厂类"""
+    """Appium Driver 工厂类（支持 device_mode: nox | avd | real）"""
 
     _driver = None
+    _avd_process = None  # AVD 无头进程句柄
 
     # ──────────────────────────────────────────────────────
     #  工具方法
@@ -26,6 +26,43 @@ class DriverFactory:
     def _get_adb() -> str:
         android_home = os.environ.get("ANDROID_HOME", r"D:\SDK")
         return os.path.join(android_home, "platform-tools", "adb.exe")
+
+    @staticmethod
+    def _get_emulator() -> str:
+        android_home = os.environ.get("ANDROID_HOME", r"D:\SDK")
+        emulator = os.path.join(android_home, "emulator", "emulator.exe")
+        if os.path.exists(emulator):
+            return emulator
+        # 备选路径：Android Studio 默认目录
+        fallback = os.path.join(
+            os.environ.get("LOCALAPPDATA", ""),
+            "Android", "Sdk", "emulator", "emulator.exe"
+        )
+        if os.path.exists(fallback):
+            return fallback
+        raise FileNotFoundError(
+            f"找不到 emulator.exe，请确保 ANDROID_HOME={android_home} 已正确设置"
+        )
+
+    @staticmethod
+    def _list_devices_all() -> dict:
+        """返回所有设备和状态的字典 {serial: status}"""
+        adb = DriverFactory._get_adb()
+        try:
+            result = subprocess.run(
+                [adb, "devices"],
+                capture_output=True, encoding="utf-8", errors="replace", timeout=10
+            )
+            devices = {}
+            for line in result.stdout.splitlines()[1:]:
+                line = line.strip()
+                if "\t" in line:
+                    serial, status = line.split("\t", 1)
+                    devices[serial.strip()] = status.strip()
+            return devices
+        except Exception as e:
+            logger.warning(f"获取设备列表失败: {e}")
+            return {}
 
     @staticmethod
     def _list_devices() -> list:
@@ -63,7 +100,6 @@ class DriverFactory:
         if not os.path.exists(nox_console):
             raise FileNotFoundError(f"找不到 NoxConsole.exe: {nox_console}")
 
-        # 使用 -index:x 格式启动（比 -name 更可靠）
         cmd = [nox_console, "launch", f"-index:{instance_index}"]
         logger.info(f"启动夜神模拟器: {' '.join(cmd)}")
         result = subprocess.run(
@@ -100,28 +136,126 @@ class DriverFactory:
         logger.warning("等待 boot_completed 超时，继续...")
 
     # ──────────────────────────────────────────────────────
-    #  设备就绪
+    #  AVD 无头模式管理
+    # ──────────────────────────────────────────────────────
+
+    @classmethod
+    def _launch_avd_headless(cls, avd_cfg: dict) -> str:
+        """
+        以无头模式启动 AVD 模拟器，返回设备序列号。
+        关键参数：
+          -no-window          : 无界面（核心）
+          -no-audio           : 禁用音频
+          -no-boot-anim       : 跳过启动动画
+          -gpu swiftshader_indirect : 软件 GPU（无需物理显卡）
+          -skin WxH           : 指定分辨率
+        """
+        avd_name = avd_cfg.get("name", "Pixel_6_Android36")
+        port = int(avd_cfg.get("port", 5554))
+        skin = avd_cfg.get("skin", "900x1600")
+        boot_timeout = int(avd_cfg.get("boot_timeout", 180))
+        serial = f"emulator-{port}"
+
+        adb = DriverFactory._get_adb()
+
+        # 如果设备已在线，直接返回
+        devices = DriverFactory._list_devices()
+        if serial in devices:
+            logger.info(f"AVD {serial} 已在线，跳过启动")
+            return serial
+
+        emulator = DriverFactory._get_emulator()
+        cmd = [
+            emulator,
+            "-avd", avd_name,
+            "-no-window",               # 核心：无界面
+            "-no-audio",                # 禁用音频
+            "-no-boot-anim",            # 跳过启动动画
+            "-no-snapshot",             # 不使用快照（避免快照载入失败）
+            "-skip-adb-auth",           # 跳过 adb 认证对话框（关键：避免 unauthorized）
+            "-skin", skin,              # 分辨率
+            "-gpu", "swiftshader_indirect",  # 软件 GPU
+            "-port", str(port),
+        ]
+        logger.info(f"[无头模式] 启动 AVD: {avd_name} (序列号: {serial}, 分辨率: {skin})")
+
+        # 注意：AVD emulator 不能使用 CREATE_NO_WINDOW，否则设备无法注册到 adb
+        # 使用 DETACHED_PROCESS 让其脱离当前进程树独立运行
+        cls._avd_process = subprocess.Popen(
+            cmd,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            stdin=subprocess.DEVNULL,
+            creationflags=subprocess.DETACHED_PROCESS if hasattr(subprocess, "DETACHED_PROCESS") else 0,
+        )
+        logger.info(f"AVD 进程已启动 (PID: {cls._avd_process.pid})，等待设备上线...")
+
+        # 等待设备上线并启动完成
+        # 注意：首次使用需手动在模拟器界面授权 USB 调试，授权会保存到 ~/.android/avd/<name>.avd/adb_keys
+        deadline = time.time() + boot_timeout
+        while time.time() < deadline:
+            devices = DriverFactory._list_devices()
+            if serial in devices:
+                logger.info(f"AVD {serial} 已上线")
+                DriverFactory._wait_boot_completed(serial, timeout=min(60, int(deadline - time.time())))
+                return serial
+            # 检查是否 unauthorized（提示用户手动授权）
+            devices_all = DriverFactory._list_devices_all()
+            status = devices_all.get(serial, "")
+            if status == "unauthorized":
+                logger.warning(f"设备 {serial} 未授权 USB 调试，请在模拟器界面手动授权")
+            elif status:
+                logger.info(f"设备 {serial} 状态: {status}")
+            time.sleep(5)
+
+        raise RuntimeError(f"等待 AVD {avd_name} 启动超时 ({boot_timeout}s)，请确认 USB 调试已授权")
+
+    @classmethod
+    def quit_avd(cls, avd_cfg: dict):
+        """关闭 AVD 模拟器"""
+        port = int(avd_cfg.get("port", 5554))
+        serial = f"emulator-{port}"
+        adb = DriverFactory._get_adb()
+        try:
+            subprocess.run([adb, "-s", serial, "emu", "kill"],
+                           capture_output=True, timeout=10)
+            logger.info(f"AVD {serial} 已关闭")
+        except Exception as e:
+            logger.warning(f"关闭 AVD 异常: {e}")
+        if cls._avd_process:
+            try:
+                cls._avd_process.terminate()
+                cls._avd_process.wait(timeout=5)
+            except Exception:
+                pass
+            cls._avd_process = None
+
+    # ──────────────────────────────────────────────────────
+    #  设备就绪（三种模式统一入口）
     # ──────────────────────────────────────────────────────
 
     @staticmethod
     def ensure_device(config: dict = None) -> str:
         """
-        确保有可用设备在线并返回其序列号。
-        流程：
-          1. 重启 adb server（kill-server + start-server），清除设备缓存
-          2. 尝试连接模拟器 ADB 端口
-          3. 检测是否有在线设备
-          4. 若无设备 → 自动启动夜神模拟器
-          5. 等待设备上线并 boot 完成
+        根据 device_mode 确保设备就绪，返回设备序列号。
+
+        device_mode: nox  -> 夜神模拟器（已启动则直接连接，未启动则自动启动）
+        device_mode: avd  -> Android Studio AVD 无头模式（无界面）
+        device_mode: real -> 真机（自动识别第一个在线设备）
         """
         if config is None:
             config = load_config()
 
+        mode = config.get("device_mode", "nox").strip().lower()
         adb = DriverFactory._get_adb()
-        nox_cfg = config.get("nox", {})
-        nox_adb_host = nox_cfg.get("adb_host", "127.0.0.1:62001")
 
-        # 重启 adb server，清除旧连接缓存，确保设备列表准确
+        # ── AVD 无头模式 ──（AVD 模式下不重启 adb，否则 emulator 会变 unauthorized）
+        if mode == "avd":
+            avd_cfg = config.get("avd", {})
+            logger.info(f"[device_mode=avd] 启动 AVD 无头模式: {avd_cfg.get('name')}")
+            return DriverFactory._launch_avd_headless(avd_cfg)
+
+        # ── 真机/夜神 模式才重启 adb server ──
         logger.info("重启 adb server（kill-server + start-server）...")
         subprocess.run([adb, "kill-server"],
                        capture_output=True, encoding="utf-8", errors="replace", timeout=10)
@@ -130,31 +264,42 @@ class DriverFactory:
                        capture_output=True, encoding="utf-8", errors="replace", timeout=15)
         time.sleep(1)
 
-        # 尝试连接夜神模拟器 ADB 端口
-        logger.info(f"尝试连接夜神模拟器: {nox_adb_host}")
+        # ── 真机模式 ──
+        if mode == "real":
+            real_cfg = config.get("real", {})
+            serial = real_cfg.get("serial", "").strip()
+            logger.info("[device_mode=real] 检测真机设备...")
+            devices = DriverFactory._list_devices()
+            if not devices:
+                raise RuntimeError("没有检测到已连接的真机，请确认 USB 调试已开启")
+            if serial and serial in devices:
+                logger.info(f"使用指定真机: {serial}")
+                return serial
+            preferred = devices[0]
+            logger.info(f"自动选择真机: {preferred}")
+            return preferred
+
+        # ── 夜神模拟器模式（默认） ──
+        nox_cfg = config.get("nox", {})
+        nox_adb_host = nox_cfg.get("adb_host", "127.0.0.1:62001")
+        logger.info(f"[device_mode=nox] 尝试连接夜神模拟器: {nox_adb_host}")
         subprocess.run([adb, "connect", nox_adb_host],
                        capture_output=True, encoding="utf-8", errors="replace", timeout=10)
         time.sleep(2)
 
-        # 检测在线设备
         devices = DriverFactory._list_devices()
         if devices:
             preferred = nox_adb_host if nox_adb_host in devices else devices[0]
             logger.info(f"检测到在线设备: {preferred}")
             return preferred
 
-        # 无设备 → 启动夜神模拟器
         logger.info("未检测到在线设备，正在启动夜神模拟器...")
         DriverFactory._launch_nox(nox_cfg)
 
-        # 等待设备上线
         boot_timeout = nox_cfg.get("boot_timeout", 180)
-        logger.info(f"等待模拟器启动（最长 {boot_timeout}s）...")
         deadline = time.time() + boot_timeout
         while time.time() < deadline:
-            # 重新尝试连接
-            subprocess.run([adb, "connect", nox_adb_host],
-                           capture_output=True, timeout=10)
+            subprocess.run([adb, "connect", nox_adb_host], capture_output=True, timeout=10)
             devices = DriverFactory._list_devices()
             if devices:
                 serial = nox_adb_host if nox_adb_host in devices else devices[0]
@@ -189,7 +334,6 @@ class DriverFactory:
         if not appium_cmd:
             raise FileNotFoundError("找不到 appium 命令，请执行: npm install -g appium")
 
-        # 确保子进程能找到正确的 adb
         env = os.environ.copy()
         android_home = env.get("ANDROID_HOME", r"D:\SDK")
         env.setdefault("ANDROID_HOME", android_home)
@@ -229,16 +373,17 @@ class DriverFactory:
         caps_cfg = config["caps"]
         appium_url = config["appium"]["server"]
         timeout_cfg = config.get("timeout", {})
+        mode = config.get("device_mode", "nox").strip().lower()
 
         options = UiAutomator2Options()
         options.platform_name = caps_cfg.get("platformName", "Android")
         options.automation_name = caps_cfg.get("automationName", "UiAutomator2")
-        options.device_name = caps_cfg.get("deviceName", "127.0.0.1:62001")
+        options.device_name = caps_cfg.get("deviceName", "emulator-5554")
         options.app_package = caps_cfg.get("appPackage")
         options.app_activity = caps_cfg.get("appActivity")
         options.no_reset = caps_cfg.get("noReset", True)
 
-        # noReset=false 时需要提供 app 路径，Appium 才会执行卸载重装
+        # noReset=false 时需要提供 app 路径
         if not options.no_reset:
             apk_cfg = config.get("apk", {})
             apk_path = apk_cfg.get("path", "")
@@ -250,6 +395,7 @@ class DriverFactory:
                 logger.info(f"noReset=false，设置 app 路径: {apk_path}")
             else:
                 logger.warning(f"noReset=false 但 APK 不存在: {apk_path}，将跳过重装")
+
         options.auto_grant_permissions = caps_cfg.get("autoGrantPermissions", True)
         options.new_command_timeout = caps_cfg.get("newCommandTimeout", 300)
 
@@ -261,21 +407,30 @@ class DriverFactory:
             options.set_capability("resetKeyboard", True)
         if caps_cfg.get("appWaitDuration"):
             options.set_capability("appWaitDuration", caps_cfg["appWaitDuration"])
+        # AVD 无头模式额外优化：禁用动画加速执行
+        if mode == "avd":
+            options.set_capability("disableWindowAnimation", True)
 
         logger.info(f"正在连接 Appium Server: {appium_url}")
-        logger.info(f"设备: {caps_cfg.get('deviceName')}, 包名: {caps_cfg.get('appPackage')}")
+        logger.info(f"设备: {caps_cfg.get('deviceName')}, 包名: {caps_cfg.get('appPackage')}, 模式: {mode}")
 
         driver = webdriver.Remote(appium_url, options=options)
         driver.implicitly_wait(timeout_cfg.get("implicit_wait", 10))
 
-        # noReset=true 不会自动启动 APP，手动激活
+        # 启动 APP（noReset=true 时 Appium 不会自动打开，需手动激活）
         if caps_cfg.get("noReset", True):
             app_package = caps_cfg.get("appPackage")
             app_activity = caps_cfg.get("appActivity")
             if app_package and app_activity:
                 logger.info(f"启动 APP: {app_package}/{app_activity}")
                 try:
-                    driver.start_activity(app_package, app_activity)
+                    # AVD/真机使用 mobile: startActivity，夜神使用 start_activity
+                    if mode in ("avd", "real"):
+                        driver.execute_script("mobile: startActivity", {
+                            "component": f"{app_package}/{app_activity}"
+                        })
+                    else:
+                        driver.start_activity(app_package, app_activity)
                     time.sleep(3)
                 except Exception as e:
                     logger.warning(f"启动 Activity 失败: {e}")
@@ -354,7 +509,7 @@ class DriverFactory:
             if not cls._is_package_installed(serial, app_package):
                 cls._install_apk(serial, app_apk, "目标 APP")
             else:
-                logger.info(f"目标 APP 已安装，跳过")
+                logger.info("目标 APP 已安装，跳过")
 
         # 2. Appium Settings
         home = os.path.expanduser("~")

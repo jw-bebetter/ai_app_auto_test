@@ -52,14 +52,13 @@ logger.info(f"日志文件: {_LOG_FILE}")
 
 def _ensure_adb_connected(config: dict) -> str:
     """
-    确保有可用设备在线。
-    检测到设备则直接使用，无设备则自动启动 AVD。
+    根据 device_mode 确保设备就绪。
     返回设备序列号并写回 config['caps']['deviceName']。
     """
     device = DriverFactory.ensure_device(config)
-    # 把实际设备序列号写回 config，确保 create_driver 使用正确的设备
     config.setdefault("caps", {})["deviceName"] = device
-    logger.info(f"设备已就绪: {device}")
+    mode = config.get("device_mode", "nox")
+    logger.info(f"设备已就绪: {device} [模式: {mode}]")
 
 
 @pytest.fixture(scope="session")
@@ -73,8 +72,9 @@ def driver(config):
     """
     Session 级 Appium Driver fixture。
     整个测试会话只创建一次 driver，所有测试用例共享。
+    支持 device_mode: nox | avd | real
     """
-    # 自动检测设备，无设备时启动夜神模拟器
+    # 确保设备就绪（按 device_mode 自动选择设备类型）
     _ensure_adb_connected(config)
 
     # 自动启动 Appium Server
@@ -95,6 +95,16 @@ def driver(config):
     # 测试结束后关闭
     logger.info("所有测试完成，关闭 Driver")
     DriverFactory.quit_driver()
+
+    # AVD 模式且 auto_quit=true 时自动关闭模拟器
+    mode = config.get("device_mode", "nox")
+    if mode == "avd":
+        avd_cfg = config.get("avd", {})
+        if avd_cfg.get("auto_quit", False):
+            logger.info("[device_mode=avd] auto_quit=true，关闭 AVD 模拟器")
+            DriverFactory.quit_avd(avd_cfg)
+        else:
+            logger.info("[device_mode=avd] auto_quit=false，保持 AVD 运行")
 
 
 @pytest.fixture(scope="function")

@@ -50,9 +50,11 @@ settings_btn = wait.until(
 )
 print(f"\n找到设置按钮: {settings_btn.get_attribute('bounds')}")
 
+
+settings_btn.click()
 # 4. 点击设置（使用坐标点击，避免 UiAutomator2 崩溃）
 # bounds=[804,94][868,158]，中心点约 (836, 126)
-driver.tap([(836, 126)])
+# driver.tap([(836, 126)])
 print("已点击设置按钮")
 
 time.sleep(2)

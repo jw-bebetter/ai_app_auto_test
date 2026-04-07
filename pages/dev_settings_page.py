@@ -51,14 +51,38 @@ class DevSettingsPage(BasePage):
         logger.info(f"计算开发者口令: {password}")
         return password
 
+    # def _long_press_top_right(self):
+    #     """在登录页右上角边缘区域长按 5 秒，触发开发者口令弹框"""
+    #     size = self.driver.get_window_size()
+    #     x = int(size["width"] * 0.89)
+    #     y = int(size["height"] * 0.06)
+    #     logger.info(f"屏幕尺寸: {size['width']}x{size['height']}, 长按位置: ({x}, {y})")
+    #     self.long_press_at(x, y, duration=5000)
+    #     time.sleep(2)
+
     def _long_press_top_right(self):
-        """在登录页右上角边缘区域长按 5 秒，触发开发者口令弹框"""
-        size = self.driver.get_window_size()
-        x = int(size["width"] * 0.89)
-        y = int(size["height"] * 0.06)
-        logger.info(f"屏幕尺寸: {size['width']}x{size['height']}, 长按位置: ({x}, {y})")
-        self.long_press_at(x, y, duration=5000)
+        """金蝶云星辰登录页右上角长按触发开发者弹框（适配APP可视区域）"""
+        # 常量抽离，便于维护
+        X_RATIO = 0.85  # 横向85%，更靠内，避开边缘
+        Y_RATIO = 0.10  # 纵向10%，完全避开状态栏
+        DURATION = 5000  # 长按5秒
+        WAIT_TIMEOUT = 5  # 等待超时5秒
+
+        # 获取APP可视区域
+        rect = self.driver.get_window_rect()
+        app_width, app_height = rect["width"], rect["height"]
+        app_left, app_top = rect["x"], rect["y"]
+
+        # 计算坐标
+        x = app_left + int(app_width * X_RATIO)
+        y = app_top + int(app_height * Y_RATIO)
+
+        logger.info(f"金蝶云星辰APP可视区域: {app_width}x{app_height}, 长按位置: ({x}, {y})")
+        self.long_press_at(x, y, duration=DURATION)
         time.sleep(2)
+
+
+
 
     def _input_dev_password(self):
         """在弹框中输入时间口令并点击确定。

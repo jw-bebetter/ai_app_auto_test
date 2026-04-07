@@ -2,7 +2,11 @@
 appium:
   server: "http://127.0.0.1:4723"
 
-# 夜神模拟器配置
+# 设备模式配置
+# 可选値: nox (夜神模拟器) | avd (无头AVD模拟器) | real (真机)
+device_mode: nox
+
+# 夜神模拟器配置（device_mode: nox 时使用）
 nox:
   # 夜神模拟器安装目录
   install_dir: "D:\\yeshen\\Nox\\bin"
@@ -15,11 +19,31 @@ nox:
   # 等待模拟器启动的最大秒数
   boot_timeout: 180
 
+# Android Studio AVD 无头模式配置（device_mode: avd 时使用）
+avd:
+  # 要启动的 AVD 名称（avdmanager list avd 可查看）
+  # 注意：Android 37 (API 37) 有 16KB 页面对齐问题，推荐使用 Android 36
+  name: "Pixel_6_Android36"
+  # ADB 端口（设备序列号为 emulator-{port}）
+  port: 5554
+  # 屏幕分辨率
+  skin: "900x1600"
+  # 启动超时秒数
+  boot_timeout: 180
+  # 测试结束后是否自动关闭 AVD
+  auto_quit: false
+
+# 真机配置（device_mode: real 时使用）
+real:
+  # ADB 设备序列号（通过 adb devices 获取）
+  # 空则自动使用第一个在线设备
+  serial: ""
+
 # 设备 Capabilities
 caps:
   platformName: "Android"
   automationName: "UiAutomator2"
-  deviceName: "127.0.0.1:62025"
+  deviceName: "emulator-5554"  # 会被 ensure_device 覆写
   appPackage: "com.kdcloudapp"
   appActivity: "com.kdcloudapp.StartActivity"
   noReset: false
